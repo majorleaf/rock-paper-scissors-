@@ -1,0 +1,28 @@
+ROCK PAPER SCISSORS
+
+1- Understanding The Problem:
+Code a game where the user plays rock paper siccors against the computer.
+The game goes in rounds.
+There are 3 options for each player to choose from: rock, paper, scissors.
+Rock beats Scissors.
+Paper beats Rock.
+Scissors beats Paper.
+If the same options are chosen, the round is a draw.
+When a player wins 5 rounds, he wins.
+
+2- Plan:
+The game will be played in console of Google Chrome.
+The inputs may be done via prompt input.
+Correct spelling will be assumed.
+
+3- Pseudocode:
+When round number is below or equal to 5:
+    User inputs "rock", "paper" or "scissors"
+    Computer randomly chooses one of those options as well
+    The user and computer selections are compared
+    If no draw, the rounds score is incremented for the winner side score
+    If draw, round is repeated
+    Round number is incremented
+If round number is 5, winner is announced depending on the comparison of scores
+
+4- Divide and Conquer:
